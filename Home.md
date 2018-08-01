@@ -1,2 +1,2 @@
 Welcome to the morriton wiki!
-Juhu
+Coming not so soon!
